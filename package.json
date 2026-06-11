@@ -1,0 +1,14 @@
+{
+  "name": "smart-usa-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart USA Tools — frontend and backend monorepo",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "start:backend": "cd backend && npm start",
+    "test:backend": "cd backend && npm test"
+  }
+}
