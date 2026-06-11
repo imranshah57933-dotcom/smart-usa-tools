@@ -37,7 +37,7 @@ export function BlogCard({ post }: BlogCardProps) {
         href={post.slug === "how-to-build-credit-in-the-us" ? "/guides/how-to-build-credit" : "/blog"}
         className="relative mt-5 inline-flex w-fit items-center gap-1 rounded-lg bg-sky-50 px-3 py-1.5 text-sm font-semibold text-sky-700 transition-all hover:bg-sky-600 hover:text-white"
       >
-        Read Article
+        Read Article 
         <span className="transition-transform group-hover:translate-x-0.5" aria-hidden>
           →
         </span>
